@@ -5,5 +5,5 @@ export const Route = createFileRoute("/company")({
 });
 
 function Company() {
-  return <div>Company</div>;
+  return <div>Company sss</div>;
 }
