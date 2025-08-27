@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-grey: #667482;
+  --color-primary: #0169d9;
+  --color-primary-10: #e6f0fc;
+  --color-primary-gradient: linear-gradient(
+    265.41deg,
+    #2c8ffa 1.27%,
+    #0054ae 88.61%
+  );
+  --color-radial-primary-gradient: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(44, 143, 250, 0.4) 0%,
+    rgba(255, 255, 255, 0.4) 100%
+  );
+  --font-body: Inter, sans-serif;
+  --color: #334558;
+  --default-font-family: Inter, sans-serif;
+  --color-neutral-900: #00172f;
+  --color-neutral-800: #334558;
+  --color-black-shadow: #0d437c1a;
+  --breakpoint-3xl: 103rem;
+}
+
+body {
+  @apply text-neutral-900 text-xl font-medium;
+}
+
+.background-light-gradient {
+  background:
+    linear-gradient(
+      276.34deg,
+      rgba(242, 247, 253, 0.1) 4.66%,
+      rgba(1, 84, 174, 0.1) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0) 43.33%,
+      rgba(255, 255, 255, 0.9) 77.33%
+    );
+
+  @apply bg-cover bg-center;
+}
+
+.text-primary-gradient {
+  @apply bg-[linear-gradient(265.41deg,#2C8FFA_1.27%,#0054AE_88.61%)] bg-clip-text text-transparent;
+}
+
+.benefit-box-shadow {
+  @apply shadow-[0_0.25rem_0.75rem_0_#0d437c1a];
+}
+
+.primary-box-shadow {
+  @apply shadow-[0.5rem_0.1rem_2rem_0_#00172F1A];
+}
